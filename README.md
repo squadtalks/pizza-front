@@ -1,0 +1,1 @@
+Serve these files (open index.html) and edit config.js to point to your backend.

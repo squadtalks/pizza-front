@@ -1,0 +1,18 @@
+
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Spin the Mozzarella Wheel</title>
+<link rel="stylesheet" href="style.css"/><script defer src="config.js"></script><script defer src="app.js"></script></head>
+<body>
+  <div class="wrap">
+    <header><h1>Spin the Mozzarella Wheel</h1><p>Your pizza, your prize!</p></header>
+    <main>
+      <section id="auth">
+        <label>Mobile</label><input id="phone" placeholder="9XXXXXXXXX"/><button id="send">Send OTP</button>
+        <div id="otpArea" class="hidden"><label>OTP</label><input id="otp"/><button id="verify">Verify</button></div>
+      </section>
+      <section id="wheel" class="hidden"><canvas id="canvas" width="360" height="360"></canvas><button id="spinBtn">Spin</button><p id="msg"></p></section>
+      <section id="result" class="hidden"><p id="prize"></p><div id="couponBox" class="hidden"><p>Coupon: <span id="coupon"/></p><p>Expires: <span id="expiry"/></p></div></section>
+    </main>
+  </div>
+</body></html>
